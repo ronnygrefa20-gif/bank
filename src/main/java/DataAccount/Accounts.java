@@ -34,10 +34,10 @@ public class Accounts {
     
     }
     public void print(Account account){
-        System.out.println("saldo"+account.getBalance());
-        System.out.println("numero de deposito"+ account.getNumberDeposits());
-        System.out.println("numeros de retiros"+ account.getNumberwithdrawals());
-        System.out.println("interes anual"+ account.getAnnualInterestRate());
+        System.out.println("saldo: "+account.getBalance());
+        System.out.println("numero de deposito: "+ account.getNumberDeposits());
+        System.out.println("numeros de retiros: "+ account.getNumberwithdrawals());
+        System.out.println("interes anual: "+ account.getAnnualInterestRate());
         System.out.println("");
     
     }
